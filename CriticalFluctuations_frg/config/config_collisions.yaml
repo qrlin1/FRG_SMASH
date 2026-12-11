@@ -1,0 +1,22 @@
+Version: 1.8
+Logging:
+    default: INFO
+
+General:
+    Modus:         List
+    Time_Step_Mode: None
+    Delta_Time:    0.01
+    End_Time:      101.0
+    Randomseed:    -1
+    Nevents:       12500
+
+Output:
+    Collisions:
+        Format:    ["Binary"]
+
+Collision_Term:
+    NNbar_Treatment: "resonances"
+
+Modi:
+    List:
+        Shift_Id: 0

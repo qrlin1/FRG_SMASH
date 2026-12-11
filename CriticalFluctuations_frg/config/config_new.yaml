@@ -1,0 +1,30 @@
+Logging:
+    default: INFO
+
+General:
+    Modus:         Sphere
+    Time_Step_Mode: None
+    Delta_Time:    1
+    End_Time:      0.0
+    Randomseed:    -1
+    Nevents:   1
+
+Output:
+    Output_Interval: 1.0
+    Particles:
+        Format:          ["Oscar2013"]
+        Only_Final: Yes
+
+Modi:
+    Sphere:
+        Radius: 9.0
+        Initial_Condition: "thermal momenta"
+        Use_Thermal_Multiplicities: True
+        Temperature: 0.09833197285273206
+        Baryon_Chemical_Potential: 0.5521655098639559
+        Charge_Chemical_Potential: -0.009440998953805232
+        Strange_Chemical_Potential: 0.0925716376048386
+
+Collision_Term:
+    Two_to_One: False
+    No_Collisions: True
